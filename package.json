@@ -1,0 +1,20 @@
+{
+  "name": "randomizador-posts",
+  "version": "1.0.0",
+  "description": "Gera posts 1080x1080 para redes sociais com fundos randomizados.",
+  "main": "gerar-posts.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node gerar-posts.js",
+    "all": "node gerar-posts.js --estilo all",
+    "lote": "node gerar-posts.js -n 10",
+    "preview": "node preview-server.js",
+    "galeria": "node gerar-posts.js --galeria 400",
+    "build:pages": "node build-galeria-pages.js"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.0.0",
+    "sharp": "^0.33.5",
+    "twemoji": "^14.0.2"
+  }
+}
