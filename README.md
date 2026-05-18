@@ -14,5 +14,14 @@ npm run preview          # http://127.0.0.1:3848/galeria
 
 1. Gere ou atualize os posts: `npm run galeria`
 2. Monte a pasta `docs/`: `npm run build:pages`
-3. No GitHub: **Settings → Pages → Source**: branch `main`, pasta `/docs`
-4. A galeria fica em: `https://<seu-usuario>.github.io/script-randomizador/`
+3. Publique no GitHub (primeira vez):
+
+```powershell
+gh auth login
+gh repo create script-randomizador --public --source=. --remote=origin --push
+```
+
+Se o repositório já existir: `git push -u origin main`
+
+4. No GitHub: **Settings → Pages → Build and deployment → Source**: branch `main`, pasta `/docs`
+5. URL da galeria: `https://httpred0.github.io/script-randomizador/`
