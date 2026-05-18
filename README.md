@@ -25,3 +25,17 @@ Se o repositório já existir: `git push -u origin main`
 
 4. No GitHub: **Settings → Pages → Build and deployment → Source**: branch `main`, pasta `/docs`
 5. URL da galeria: `https://httpred0.github.io/script-randomizador/`
+
+## Vercel
+
+O site estático fica em `docs/`. Sem isso a Vercel procura `index.html` na raiz e devolve **404**.
+
+O arquivo `vercel.json` já define `outputDirectory: "docs"`. Ao importar o repo:
+
+- **Framework Preset:** Other
+- **Root Directory:** (vazio / raiz do repo)
+- Não defina outro “Output Directory” no painel (deixe o `vercel.json` mandar)
+
+Depois do deploy: `https://seu-projeto.vercel.app/`
+
+**GitHub Pages** continua sendo a opção mais simples para ~120 MB de PNGs (Settings → Pages → branch `main`, pasta `/docs`).
